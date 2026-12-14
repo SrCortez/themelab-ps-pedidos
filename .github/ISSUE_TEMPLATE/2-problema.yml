@@ -1,0 +1,23 @@
+name: Problema num tema / Problem with a theme
+description: O tema não funciona ou aparece errado. / The theme does not work or looks wrong.
+title: "[Problema] "
+body:
+  - type: input
+    id: tema
+    attributes:
+      label: Nome do tema / Theme name
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Console e versão do sistema ou do OPL / Console and system or OPL version
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Uma foto da TV ajuda muito. / A photo of the TV helps a lot.
+    validations:
+      required: true

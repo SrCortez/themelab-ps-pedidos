@@ -1,0 +1,36 @@
+name: Retirada ou crédito / Removal or credit
+description: Pedir a retirada de um tema ou corrigir quem fez. / Ask for a theme to be removed or its credit fixed.
+title: "[Retirada ou crédito] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este pedido é público. Não escreva endereço, telefone nem documento.
+        This request is public. Do not post your address, phone number or ID.
+  - type: dropdown
+    id: pedido
+    attributes:
+      label: O que você quer? / What do you need?
+      options:
+        - Retirar o tema / Remove the theme
+        - Corrigir o crédito / Fix the credit
+    validations:
+      required: true
+  - type: input
+    id: tema
+    attributes:
+      label: Nome do tema ou link da página / Theme name or page link
+    validations:
+      required: true
+  - type: textarea
+    id: ligacao
+    attributes:
+      label: Qual é a sua ligação com o tema? / How are you related to the theme?
+      description: Você fez o tema, fez a arte ou é dono dos direitos? Um link que mostre isso ajuda. / Did you make the theme, make the art or own the rights? A link that shows it helps.
+    validations:
+      required: true
+  - type: input
+    id: credito
+    attributes:
+      label: Nome e link para o crédito / Name and link for the credit
+      description: Só se o pedido for de crédito. / Only for credit requests.
